@@ -1,7 +1,12 @@
 :root {
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
+    overflow-x: hidden;
     font-family: 'Inter', sans-serif;
     margin: 0;
     padding: 0;
@@ -55,6 +60,7 @@ body {
     color: white;
     width: 100%;
     height: 40px;
+    z-index: 100;
 }
 
 .nav-links {
@@ -207,19 +213,20 @@ body {
     display: grid;
     justify-content: center;
     align-items: center;
-    grid-template-columns: repeat(2, 450px);
+    grid-template-columns: repeat(2, auto);
     gap: 20px;
 }
 
 .project-card {
+    cursor: pointer;
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    flex-direction: row;
+    align-items: flex-start;
     justify-content: center;
     text-align: center;
-    padding: 20px;
+
     height: 200px;
-    width: 400px;
+    width: clamp(450px, 20vw, 550px);
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     transition: transform 0.3s ease;
@@ -230,15 +237,163 @@ body {
 }
 
 .project-card img {
-    border-radius: 10px;
+    margin-right: auto;
+    border-radius: 10px 0 0 10px;
     width: 200px;
     height: 200px;
     object-fit: cover;
 }
 
-.project-card p {
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: center;
+    margin-right: auto;
+    margin-left: 20px;
+}
+
+.project-card p.head {
+    margin-right: auto;
+    margin-top: 10px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+.project-card p.loc {
     margin-top: 10px;
     font-size: 1.2rem;
+    font-weight: 400;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.project-card p.loc img {
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+    margin-bottom: 2px;
+}
+
+.project-card p.desc {
+    margin-top: 10px;
+    font-size: 1rem;
+    text-align: left;
+    font-weight: 400;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    width: 100%;
+    height: 30vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+footer div {
+    height: 67%;
+    width: 100%;
+    margin: 0 40px 0 40px;
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+}
+
+.ft-section {
+    align-items: flex-start;
+    text-align: left;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.ft-section h2 {
+    width: 100%;
+    border-bottom: 1px solid white;
+}
+.ft-section a {
+    display: inline-block;
+    text-align: left;
+    text-decoration: none;
+    color: white;
+    width: 100%;
+    font-size: 1.2rem;
+}
+.ft-section a:after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: width 0.3s;
+}
+
+.ft-section a:hover::after {
+    width: 100%;
+}
+
+.footer-logo {
     font-family: 'Cormorant Garamond', serif;
+    font-size: 6rem;
     font-weight: 800;
+    margin-left: auto;
+    margin-right: 80px;
+}
+main {
+    min-height: 100vh;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form input {
+    border: 1px solid black;
+    width: 80%;
+    height: 50px;
+    border-radius: 100px;
+    background-color: #ffffff;
+    color: #ffffff;
+    font-size: 1.2rem;
+    padding: 0 20px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.form input::placeholder, .form textarea::placeholder {
+    font-size: 1.2rem;
+    font-family: 'Inter', sans-serif;
+}
+.form input:focus, .form textarea:focus {
+  transform: scale(1.05);
+}
+
+.form textarea {
+    border: 1px solid black;
+    width: 80%;
+    height: 150px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #ffffff;
+    font-size: 1.2rem;
+    padding: 20px;
+    resize: none;
+    transition: transform 0.3s ease;
 }
