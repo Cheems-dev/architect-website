@@ -8,6 +8,16 @@
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script type="module" src="/dist/project-page.js" defer></script>
+    <script>
+    function changeWord(index) {
+        const rotator = document.getElementById("rotator");
+        const headerSize = getComputedStyle(document.documentElement)
+            .getPropertyValue("--headersize");
+
+        rotator.style.transform = `translateY(calc(${headerSize} * -${index}))`;
+    }
+</script>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -20,47 +30,29 @@
 </nav>
 <main class="fadein">
     <h1 class="header page-head">Projekty</h1>
-    <p class="subtext center">Najděte svůj vysněný dům</p>   <div class="filter-bar">
-    <button id="all-filter" class="filter-button active">
+    <p class="subtext center">Najděte svůj vysněný
+        <span class="rot-wrapper">
+        <span class="rotator" id="rotator">
+            <span>Prostor</span>
+            <span>Dům</span>
+            <span>Office</span>
+        </span>
+        </span></p>   <div class="filter-bar">
+    <button id="all-filter" onclick="changeWord(0)" class="filter-button active">
         <img src="images/key.svg" alt="key">
         Vše
     </button>
-    <button id="residence-filter" class="filter-button">
+    <button id="residence-filter" onclick="changeWord(1)" class="filter-button">
         <img src="images/residential.svg" alt="residential housing">
         Rezidence
     </button>
-    <button id="commercial-filter" class="filter-button">
+    <button id="commercial-filter" onclick="changeWord(2)" class="filter-button">
         <img src="images/commerical.svg" alt="commercial spaces">
         Komerční
     </button>
 </div>
-    <div class="grid-projects">
-        <div class="project-card">
-            <img src="images/villa1.jpg" alt="villa">
-            <div class="card-content">
-                <p class="head">Rezidence "Serene"</p>
-                <p class="loc">
-                    <img src="images/location.svg" alt="location">
-                    Brno
-                </p>
-                <p class="desc">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                </p>
-            </div>
-        </div>
-        <div class="project-card">
-            <img src="images/villa1.jpg" alt="villa">
-            <div class="card-content">
-                <p class="head">Rezidence "Serene"</p>
-                <p class="loc">
-                    <img src="images/location.svg" alt="location">
-                    Brno
-                </p>
-                <p class="desc">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                </p>
-            </div>
-        </div>
+    <div class="grid-projects" id="grid-projects">
+
     </div>
 </main>
     <footer>

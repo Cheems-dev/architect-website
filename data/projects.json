@@ -1,0 +1,307 @@
+[
+  {
+    "id": 1,
+    "name": "Vila \"Edmonton\"",
+    "location": "Praha",
+    "year": 2026,
+    "category": "residential",
+    "area": "286 m²",
+    "description": "Elegantní rodinná vila s velkorysými obytnými prostory, výrazným propojením interiéru se zahradou a důrazem na přirozené světlo.",
+    "image": "/images/villa1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Vila Aurelia",
+    "location": "Brno",
+    "year": 2025,
+    "category": "residential",
+    "area": "248 m²",
+    "description": "Současný rodinný dům založený na jednoduché geometrii, přírodních materiálech a klidné barevnosti interiéru.",
+    "image": "/images/villa2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Vila North",
+    "location": "Liberec",
+    "year": 2026,
+    "category": "residential",
+    "area": "214 m²",
+    "description": "Moderní vila, která využívá výhledy do okolní krajiny a přirozeně propojuje jednotlivá podlaží.",
+    "image": "/images/villa3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Dům Solis",
+    "location": "Olomouc",
+    "year": 2024,
+    "category": "residential",
+    "area": "192 m²",
+    "description": "Minimalistické bydlení s čistými liniemi, otevřeným obytným prostorem a soukromou zahradou ukrytou za domem.",
+    "image": "/images/villa4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Vila Eden",
+    "location": "Zlín",
+    "year": 2025,
+    "category": "residential",
+    "area": "265 m²",
+    "description": "Rodinná vila navržená jako klidné útočiště s velkými okny, krytou terasou a přímým napojením na zahradu.",
+    "image": "/images/villa5.jpg"
+  },
+
+  {
+    "id": 6,
+    "name": "Vila Terra",
+    "location": "Plzeň",
+    "year": 2024,
+    "category": "residential",
+    "area": "231 m²",
+    "description": "Současný dům kombinující kámen, dřevo a pohledový beton v harmonickém celku přizpůsobeném městskému prostředí.",
+    "image": "/images/villa1.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Rezidence Lumen",
+    "location": "České Budějovice",
+    "year": 2026,
+    "category": "residential",
+    "area": "278 m²",
+    "description": "Vzdušná rezidence postavená kolem centrálního obytného prostoru, který během dne pracuje s proměnlivým přirozeným světlem.",
+    "image": "/images/villa2.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Dům Oak",
+    "location": "Hradec Králové",
+    "year": 2025,
+    "category": "residential",
+    "area": "176 m²",
+    "description": "Kompaktní rodinný dům s výrazným zastoupením dubového dřeva, promyšleným úložným prostorem a klidným interiérem.",
+    "image": "/images/villa3.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Vila Vale",
+    "location": "Pardubice",
+    "year": 2024,
+    "category": "residential",
+    "area": "203 m²",
+    "description": "Moderní vila s otevřenou dispozicí, velkorysou terasou a měkkým přechodem mezi obytnou částí a zahradou.",
+    "image": "/images/villa4.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Rezidence Alba",
+    "location": "Ostrava",
+    "year": 2025,
+    "category": "residential",
+    "area": "318 m²",
+    "description": "Velkorysá městská rezidence, která kombinuje reprezentativní vstupní prostor s intimním rodinným zázemím.",
+    "image": "/images/villa5.jpg"
+  },
+
+  {
+    "id": 11,
+    "name": "Office Forma",
+    "location": "Praha",
+    "year": 2026,
+    "category": "commercial",
+    "area": "420 m²",
+    "description": "Moderní kancelářské prostředí s otevřenou dispozicí, klidovými zónami a výrazným důrazem na denní světlo.",
+    "image": "/images/office1.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Studio Line",
+    "location": "Brno",
+    "year": 2025,
+    "category": "commercial",
+    "area": "186 m²",
+    "description": "Kreativní pracovní prostor navržený pro flexibilní využití, týmovou spolupráci a soustředěnou individuální práci.",
+    "image": "/images/office2.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Office Haven",
+    "location": "Ostrava",
+    "year": 2024,
+    "category": "commercial",
+    "area": "365 m²",
+    "description": "Současné kanceláře s industriálním charakterem, doplněné o přírodní materiály a pohodlné zázemí pro každodenní práci.",
+    "image": "/images/office3.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Ateliér 21",
+    "location": "Olomouc",
+    "year": 2026,
+    "category": "commercial",
+    "area": "148 m²",
+    "description": "Komorní ateliér s jednoduchou dispozicí, vysokými stropy a variabilním pracovním prostorem pro kreativní tým.",
+    "image": "/images/office4.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Office Peak",
+    "location": "Plzeň",
+    "year": 2025,
+    "category": "commercial",
+    "area": "295 m²",
+    "description": "Reprezentativní kancelářské zázemí s čistým interiérem, moderními technologiemi a důrazem na komfort zaměstnanců.",
+    "image": "/images/office5.jpg"
+  },
+
+  {
+    "id": 16,
+    "name": "Studio North",
+    "location": "Liberec",
+    "year": 2024,
+    "category": "commercial",
+    "area": "172 m²",
+    "description": "Světlý pracovní prostor s výraznou dřevěnou konstrukcí a flexibilním uspořádáním pro menší kreativní tým.",
+    "image": "/images/office1.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Hala Axis",
+    "location": "Zlín",
+    "year": 2026,
+    "category": "commercial",
+    "area": "540 m²",
+    "description": "Rozsáhlý komerční objekt přeměněný na flexibilní provozní a prezentační prostor s výrazným architektonickým řešením.",
+    "image": "/images/office2.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Studio Frame",
+    "location": "České Budějovice",
+    "year": 2025,
+    "category": "commercial",
+    "area": "224 m²",
+    "description": "Moderní studio postavené na otevřeném půdorysu, subtilních detailech a příjemném propojení pracovních a společenských zón.",
+    "image": "/images/office3.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Office Loft",
+    "location": "Hradec Králové",
+    "year": 2024,
+    "category": "commercial",
+    "area": "312 m²",
+    "description": "Vzdušný kancelářský loft, který využívá původní konstrukční prvky a doplňuje je o současný nábytek a osvětlení.",
+    "image": "/images/office4.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Galerie Mono",
+    "location": "Pardubice",
+    "year": 2026,
+    "category": "commercial",
+    "area": "268 m²",
+    "description": "Minimalistický výstavní prostor navržený tak, aby architektura ustoupila do pozadí a nechala vyniknout vystavená díla.",
+    "image": "/images/office5.jpg"
+  },
+
+  {
+    "id": 21,
+    "name": "Vila Horizon",
+    "location": "Praha",
+    "year": 2025,
+    "category": "residential",
+    "area": "352 m²",
+    "description": "Velkorysá vila s panoramatickými výhledy, několika venkovními terasami a výrazným propojením interiéru s okolní zelení.",
+    "image": "/images/villa1.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Dům Atelier",
+    "location": "Brno",
+    "year": 2024,
+    "category": "residential",
+    "area": "188 m²",
+    "description": "Soukromé bydlení s pracovním ateliérem, které propojuje každodenní život s prostorem pro tvorbu a soustředění.",
+    "image": "/images/villa2.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Rezidence Verde",
+    "location": "Zlín",
+    "year": 2026,
+    "category": "residential",
+    "area": "247 m²",
+    "description": "Klidná rezidence obklopená zelení s přirozeně navazujícími obytnými prostory a zahradou.",
+    "image": "/images/villa3.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Vila Stone",
+    "location": "Karlovy Vary",
+    "year": 2025,
+    "category": "residential",
+    "area": "294 m²",
+    "description": "Elegantní dům využívající kámen jako hlavní materiál, který vytváří pevný kontrast k lehkému prosklenému interiéru.",
+    "image": "/images/villa4.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Dům Niva",
+    "location": "Jihlava",
+    "year": 2024,
+    "category": "residential",
+    "area": "164 m²",
+    "description": "Úsporně navržený rodinný dům s důrazem na jednoduchost, praktičnost a příjemné propojení hlavních obytných místností.",
+    "image": "/images/villa5.jpg"
+  },
+
+  {
+    "id": 26,
+    "name": "Office Central",
+    "location": "Praha",
+    "year": 2025,
+    "category": "commercial",
+    "area": "475 m²",
+    "description": "Reprezentativní kancelářské patro s otevřeným pracovním prostředím, několika zasedacími místnostmi a klidovou zónou.",
+    "image": "/images/office1.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Studio Vale",
+    "location": "Brno",
+    "year": 2026,
+    "category": "commercial",
+    "area": "205 m²",
+    "description": "Kompaktní kreativní studio s příjemnou atmosférou, modulárním nábytkem a dostatkem prostoru pro společnou práci.",
+    "image": "/images/office2.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Hala West",
+    "location": "Ostrava",
+    "year": 2024,
+    "category": "commercial",
+    "area": "680 m²",
+    "description": "Nově uspořádaný průmyslový prostor kombinující skladové, pracovní a prezentační funkce v jednom celku.",
+    "image": "/images/office3.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Ateliér Forma",
+    "location": "Olomouc",
+    "year": 2025,
+    "category": "commercial",
+    "area": "132 m²",
+    "description": "Malý architektonický ateliér s čistým interiérem, dostatkem přirozeného světla a důrazem na kvalitní pracovní prostředí.",
+    "image": "/images/office4.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Office Park",
+    "location": "Pardubice",
+    "year": 2026,
+    "category": "commercial",
+    "area": "390 m²",
+    "description": "Současné pracovní prostředí navržené s ohledem na flexibilitu, společné zázemí a pohodlí každodenního provozu.",
+    "image": "/images/office5.jpg"
+  }
+]

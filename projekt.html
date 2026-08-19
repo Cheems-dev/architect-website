@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script type="module" src="/dist/project.js" defer></script>
 </head>
 <body>
 <nav class="nav">
@@ -19,7 +20,7 @@
         <a class="nav-a" href="kontakt.html">Kontakt</a></div>
 </nav>
 <main class="fadein project-page">
-   <div class="container">
+   <div class="container nomargin nopadding">
        <h1 class="header center" id="name">Rezidence "Serene"</h1>
        <img id="image"  src="images/villa1.jpg" alt="">
        <div class="location-row">
@@ -28,12 +29,26 @@
        </div>
        <p id="year">2026</p>
        <p id="size">240 m²</p>
-       <a class="button-full button-arrow center" href="">
-           <img src="images/arrow-right.svg" class="invert" alt="">
+       <p id="desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium alias aspernatur excepturi laborum maxime modi possimus quaerat quam quo temporibus!</p>
+       <a class="button-full button-arrow center" href="projekty.html">
+           <img src="images/arrow-right.svg" class="invert" alt="Arrow">
            Zpět
        </a>
    </div>
 </main>
-
+<footer id="project-footer">
+    <div>
+        <div class="ft-section" >
+            <h2>Socialní média</h2>
+            <a href="">Facebook</a>
+            <a href="">Instagram</a>
+        </div>
+        <div class="ft-section">
+            <h2>Kontakt</h2>
+            <a href="">studio@astra.invalid</a>
+        </div>
+        <h1 class="footer-logo">ASTRA</h1>
+    </div>
+</footer>
 </body>
 </html>

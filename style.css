@@ -1,4 +1,5 @@
 :root {
+    --headersize: clamp(1rem, 3vw, 3rem);
 }
 
 html {
@@ -146,6 +147,7 @@ body {
     margin-top: 20px;
     padding: 6px;
     transition: transform 0.3s ease, background-color 0.3s ease;
+    margin-bottom: 20px;
 }
 
 .button-full:hover img {
@@ -422,6 +424,7 @@ main {
     align-items: center;
     grid-template-columns: repeat(3, auto);
     gap: 20px;
+    padding-bottom: 40px;
 }
 
 .filter-bar {
@@ -482,16 +485,27 @@ main {
    width: 90vw;
     height: auto;
     border-radius: 10px;
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
 
 }
 
+.nopadding {
+    padding: 0 !important;
+}
+
 .project-page {
+    padding-left: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
+    height: auto;
+    margin-bottom: 40px;
+    padding-bottom: 40px;
 }
 
 #location {
@@ -505,13 +519,50 @@ main {
     align-items: center;
     justify-content: center;
     margin-top: 20px;
-    margin-bottom: 20px;
+    margin-bottom: 0;
 }
 
 .location-row img {
     width: 20px;
     height: 20px;
     margin-right: 10px;
+}
+
+#year {
+    font-size: 1.2rem;
+    text-align: center;
+}
+#size {
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+#desc {
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+#project-footer {
+    flex-shrink: 0;
+}
+
+.rot-wrapper {
+    display: inline-block;
+    height: calc(var(--headersize));
+    overflow: hidden;
+    vertical-align: bottom;
+}
+
+.rotator {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.4s ease;
+}
+
+.rotator span {
+    height: var(--headersize);
+    line-height: var(--headersize);
+    white-space: nowrap;
 }
 
 @media (max-width: 768px) {
@@ -640,6 +691,14 @@ main {
     }
     .project-card p.desc {
         font-size: clamp(1rem, 3vw, 3rem);
+        text-align: center;
+        margin-right: auto;
+        margin-left: auto;
+
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;
+        overflow: hidden;
     }
 
 
